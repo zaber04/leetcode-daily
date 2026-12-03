@@ -130,6 +130,7 @@ Collection of LeetCode Submissions
 | [3886-sum-of-sortable-integers](https://github.com/zaber04/leetcode-daily/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3904-smallest-stable-index-ii](https://github.com/zaber04/leetcode-daily/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/zaber04/leetcode-daily/tree/main/3934-smallest-unique-subarray/) | Hard |
+| [3942-minimum-operations-to-sort-a-permutation](https://github.com/zaber04/leetcode-daily/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/zaber04/leetcode-daily/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
