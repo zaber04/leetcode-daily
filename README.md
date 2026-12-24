@@ -374,6 +374,7 @@ Collection of LeetCode Submissions
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/zaber04/leetcode-daily/tree/main/0319-bulb-switcher/) | Medium |
 | [0396-rotate-function](https://github.com/zaber04/leetcode-daily/tree/main/0396-rotate-function/) | Medium |
 | [0486-predict-the-winner](https://github.com/zaber04/leetcode-daily/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/zaber04/leetcode-daily/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -864,4 +865,8 @@ Collection of LeetCode Submissions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/zaber04/leetcode-daily/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/zaber04/leetcode-daily/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
