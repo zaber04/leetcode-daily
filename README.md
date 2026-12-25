@@ -378,6 +378,7 @@ Collection of LeetCode Submissions
 | [0396-rotate-function](https://github.com/zaber04/leetcode-daily/tree/main/0396-rotate-function/) | Medium |
 | [0486-predict-the-winner](https://github.com/zaber04/leetcode-daily/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/zaber04/leetcode-daily/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/zaber04/leetcode-daily/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0788-rotated-digits](https://github.com/zaber04/leetcode-daily/tree/main/0788-rotated-digits/) | Medium |
 | [0836-rectangle-overlap](https://github.com/zaber04/leetcode-daily/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/zaber04/leetcode-daily/tree/main/0877-stone-game/) | Medium |
@@ -470,6 +471,7 @@ Collection of LeetCode Submissions
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/zaber04/leetcode-daily/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/zaber04/leetcode-daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/zaber04/leetcode-daily/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/zaber04/leetcode-daily/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -485,6 +487,7 @@ Collection of LeetCode Submissions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/zaber04/leetcode-daily/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0672-bulb-switcher-ii](https://github.com/zaber04/leetcode-daily/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/zaber04/leetcode-daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/zaber04/leetcode-daily/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/zaber04/leetcode-daily/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -572,6 +575,7 @@ Collection of LeetCode Submissions
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/zaber04/leetcode-daily/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/zaber04/leetcode-daily/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/zaber04/leetcode-daily/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/zaber04/leetcode-daily/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
