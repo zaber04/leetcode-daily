@@ -203,6 +203,7 @@ Collection of LeetCode Submissions
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/zaber04/leetcode-daily/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/zaber04/leetcode-daily/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/zaber04/leetcode-daily/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/zaber04/leetcode-daily/tree/main/3894-traffic-signal-color/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -274,6 +275,7 @@ Collection of LeetCode Submissions
 | [3838-weighted-word-mapping](https://github.com/zaber04/leetcode-daily/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/zaber04/leetcode-daily/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/zaber04/leetcode-daily/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3894-traffic-signal-color](https://github.com/zaber04/leetcode-daily/tree/main/3894-traffic-signal-color/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/zaber04/leetcode-daily/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/zaber04/leetcode-daily/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
@@ -423,6 +425,7 @@ Collection of LeetCode Submissions
 | [3875-construct-uniform-parity-array-i](https://github.com/zaber04/leetcode-daily/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/zaber04/leetcode-daily/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/zaber04/leetcode-daily/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/zaber04/leetcode-daily/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
